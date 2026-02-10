@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upgrade e Estensioni</title>
+    <link rel="icon" type="image/x-icon" href="../Asset/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../Source/style.css" />
+  </head>
+  <body>
+    <div class="banner" id="mainBanner">
+      <img src="../Asset/alpha-prjct-wide.png" alt="Alpha Prjct Banner" />
+    </div>
+    <section class="container-content">
+      <div class="cards-grid">
+        <a href="../Services/deluxe.html" class="course-card">
+          <div class="course-card-header">
+            <img src="../Asset/deluxe.jpeg" alt="Alpha Prjct Deluxe" />
+          </div>
+          <div class="course-card-body">
+            <div class="course-title">ALPHA PRJCT DELUXE</div>
+          </div>
+        </a>
+        <a href="../Services/business.html" class="course-card">
+          <div class="course-card-header">
+            <img
+              src="../Asset/alpha-prjct-business.jpg"
+              alt="Corso Mentalità II"
+            />
+          </div>
+          <div class="course-card-body">
+            <div class="course-title">ALPHA PRJCT BUSINESS ROOM</div>
+          </div>
+        </a>
+        <a href="../Services/elite.html" class="course-card">
+          <div class="course-card-header">
+            <img
+              src="../Asset/alpha-prjct-elite.jpeg"
+              alt="Alpha Prjct Elite"
+            />
+          </div>
+          <div class="course-card-body">
+            <div class="course-title">ALPHA PRJCT ELITE</div>
+          </div>
+        </a>
+      </div>
+    </section>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const getQueryParam = (param) => {
+          const urlParams = new URLSearchParams(window.location.search);
+          return urlParams.get(param);
+        };
+
+        const isFromBusinessHomepage = getQueryParam("source") === "business";
+
+        if (isFromBusinessHomepage) {
+          const mainBanner = document.getElementById("mainBanner");
+          if (mainBanner) {
+            mainBanner.outerHTML = `
+                        <div class="container-video">
+                            <video class="video-banner" autoplay muted loop playsinline>
+                                <source src="../Asset/business-room-banner.mp4" type="video/mp4">
+                                Il tuo browser non supporta il video.
+                            </video>
+                        </div>
+                    `;
+          }
+
+          const cardsGrid = document.querySelector(".cards-grid");
+          if (cardsGrid) {
+            const courseCards = cardsGrid.querySelectorAll(".course-card");
+            courseCards.forEach((card) => {
+              const titleElement = card.querySelector(".course-title");
+              if (
+                titleElement &&
+                titleElement.textContent.trim() !== "ALPHA PRJCT ELITE"
+              ) {
+                card.style.display = "none";
+              }
+            });
+          }
+        }
+      });
+    </script>
+  </body>
+</html>

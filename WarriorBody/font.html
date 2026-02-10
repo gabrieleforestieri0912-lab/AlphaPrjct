@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Font di partenza</title>
+    <link rel="icon" type="image/x-icon" href="../Asset/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../Source/style.css" />
+    <style>
+      :root {
+        --bg-color: #121212;
+        --card-bg: #1a1a1a;
+        --text-color: #e0e0e0;
+        --accent-orange: #ff7043;
+        --accent-red: #ff5252;
+        --accent-green: #a5d6a7;
+        --border-color: #333;
+      }
+
+      .container {
+        max-width: 900px;
+        width: 100%;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+        margin-top: 40px;
+        border-bottom: 1px solid var(--border-color);
+        padding-bottom: 10px;
+      }
+
+      .stap-title {
+        color: var(--accent-orange);
+        border-bottom: 2px dotted var(--accent-orange);
+        margin-right: 5px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        background-color: var(--card-bg);
+      }
+
+      th,
+      td {
+        border: 1px solid var(--border-color);
+        padding: 12px;
+        text-align: left;
+      }
+
+      .center-text {
+        text-align: center;
+      }
+
+      /* Stap 1 Styles */
+      .anatomy-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 20px;
+        margin: 30px 0;
+        text-align: center;
+      }
+
+      .anatomy-box {
+        background: white;
+        color: black;
+        height: 120px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        border-radius: 4px;
+        margin-bottom: 10px;
+      }
+
+      /* Stap 3 Styles */
+      .progression-table th {
+        background-color: #252525;
+      }
+      .col-1 {
+        background-color: #4a2c2c;
+      }
+      .col-2 {
+        background-color: #5d4037;
+      }
+      .col-3 {
+        background-color: #558b2f;
+      }
+      .col-4 {
+        background-color: #1b5e20;
+      }
+
+      .raps-5 {
+        color: #ffab91;
+      }
+      .raps-8 {
+        color: #ffcc80;
+      }
+      .raps-10 {
+        color: #e6ee9c;
+      }
+      .raps-12 {
+        color: #a5d6a7;
+      }
+
+      /* Layout Stap 4 & 5 */
+      .flex-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        margin-top: 20px;
+      }
+
+      .main-content {
+        flex: 2;
+        min-width: 300px;
+      }
+      .sidebar {
+        flex: 1;
+        min-width: 200px;
+        border-left: 1px solid var(--border-color);
+        padding-left: 20px;
+      }
+
+      .tag {
+        background: #4a2c2c;
+        padding: 2px 8px;
+        border-radius: 4px;
+        font-size: 0.9em;
+      }
+
+      .warning {
+        color: var(--accent-red);
+        font-weight: bold;
+      }
+      .highlight {
+        color: var(--accent-green);
+        border-bottom: 1px solid var(--accent-green);
+      }
+
+      @media (max-width: 600px) {
+        .sidebar {
+          border-left: none;
+          padding-left: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="banner">
+      <img src="../Asset/alpha-prjct-wide.png" alt="ALPHA PRJCT Banner" />
+    </div>
+    <div class="container">
+      <h2>
+        <span class="step-title">Step 1</span> Scelta degli esercizi
+        fondamentali
+      </h2>
+      <p>
+        Partiamo dal presupposto che dobbiamo scegliere 1 esercizio principale
+        (di forza) e uno secondario (di ipertrofia) sul quale andremo a fare
+        delle progressioni nel tempo.
+      </p>
+
+      <table>
+        <tbody>
+          <tr>
+            <td>Panca Piana</td>
+            <td>T-Bar Row</td>
+            <td>Squat</td>
+            <td>Spinte in alto</td>
+          </tr>
+          <tr>
+            <td>Chest Press</td>
+            <td>Lat Machine</td>
+            <td>Stacco Rumeno</td>
+            <td>Alzate laterali</td>
+          </tr>
+          <tr>
+            <td>Spinte manubri</td>
+            <td>Pull Down</td>
+            <td>Affondo</td>
+            <td>Alzate posteriori</td>
+          </tr>
+          <tr>
+            <td>Croci manubri</td>
+            <td>Rematore</td>
+            <td>Leg Ext/Carl</td>
+            <td>Military Press</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="anatomy-grid">
+        <div>
+          <div class="anatomy-box">PETTO</div>
+          <p>Push up</p>
+        </div>
+        <div>
+          <div class="anatomy-box">DORSO</div>
+          <p>Lat Machine<br />Rematore</p>
+        </div>
+        <div>
+          <div class="anatomy-box">GAMBE</div>
+          <p>Hip Trus<br />Squat<br />Stacchi</p>
+        </div>
+        <div>
+          <div class="anatomy-box">BRACCIA</div>
+          <p>Curl Manubri<br />Push Down</p>
+        </div>
+      </div>
+      <div
+        style="
+          background-color: #121212;
+          color: #e0e0e0;
+          font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+          padding: 20px;
+          line-height: 1.4;
+        "
+      >
+        <h2 style="font-size: 22px; color: #ffffff; margin-bottom: 10px">
+          Step 3 Distribuzione dei lavori
+        </h2>
+        <p style="font-size: 14px; margin-bottom: 15px">
+          Il primo esercizio che andremo a fare inerente ad un gruppo muscolare
+          va sempre incentrato su lavori prettamente di forza che poi si
+          spostano su lavori di ipertrofia arrivando agli esercizi di isolamento
+          per i muscoli più piccoli evita i lavori di forza
+          <span style="color: #ff5252">!</span>
+        </p>
+
+        <table
+          style="
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            margin-bottom: 30px;
+            border: 1px solid #333;
+            font-size: 15px;
+          "
+        >
+          <thead>
+            <tr>
+              <th
+                style="
+                  padding: 8px;
+                  border: 1px solid #333;
+                  background-color: #1a1a1a;
+                "
+              >
+                +
+              </th>
+              <th
+                style="
+                  padding: 8px;
+                  border: 1px solid #333;
+                  background-color: #4a2c2c;
+                "
+              >
+                1° esercizio
+              </th>
+              <th
+                style="
+                  padding: 8px;
+                  border: 1px solid #333;
+                  background-color: #5d4037;
+                "
+              >
+                2° esercizio
+              </th>
+              <th
+                style="
+                  padding: 8px;
+                  border: 1px solid #333;
+                  background-color: #558b2f;
+                "
+              >
+                3° esercizio
+              </th>
+              <th
+                style="
+                  padding: 8px;
+                  border: 1px solid #333;
+                  background-color: #1b5e20;
+                "
+              >
+                4° esercizio
+              </th>
+              <th
+                style="
+                  padding: 8px;
+                  border: 1px solid #333;
+                  background-color: #1a1a1a;
+                "
+              >
+                -
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td
+                style="padding: 8px; border: 1px solid #333; font-weight: bold"
+              >
+                Lav di forza
+              </td>
+              <td colspan="4" style="border: 1px solid #333"></td>
+              <td
+                style="padding: 8px; border: 1px solid #333; font-weight: bold"
+              >
+                Lav Isolament
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 8px; border: 1px solid #333">
+                Muscoli grandi
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #ffab91">
+                5 Raps
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #ffcc80">
+                8 Raps
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #e6ee9c">
+                10 Raps
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #a5d6a7">
+                12+ Raps
+              </td>
+              <td style="border: 1px solid #333"></td>
+            </tr>
+            <tr>
+              <td style="padding: 8px; border: 1px solid #333">
+                Muscoli piccoli
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #ffab91">
+                8 Raps
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #ffcc80">
+                10 Raps
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #e6ee9c">
+                12+ Raps
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #555">
+                /////
+              </td>
+              <td style="border: 1px solid #333"></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2 style="font-size: 22px; color: #ffffff; margin-bottom: 10px">
+          Step 4 Split e Giorni di allenamento
+        </h2>
+        <p style="font-size: 14px; margin-bottom: 10px">
+          <strong>Giorni di recupero:</strong> Petto/Gambe/Dorso
+          <span
+            style="
+              background-color: #4a2c2c;
+              padding: 2px 6px;
+              border-radius: 3px;
+            "
+            >2/3g</span
+          >
+          &nbsp;&nbsp; Spalle/Bicipiti/Tricipiti/Polpacci
+          <span
+            style="
+              background-color: #4a2c2c;
+              padding: 2px 6px;
+              border-radius: 3px;
+            "
+            >1/2g</span
+          >
+        </p>
+        <p style="font-size: 14px; margin-bottom: 15px">
+          Nei giorni in cui sei più riposato per via del
+          <span style="color: #a5d6a7; border-bottom: 1px solid #a5d6a7"
+            >"Maggiore Recupero"</span
+          >
+          allena i muscoli carenti
+        </p>
+
+        <table
+          style="
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 14px;
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+          "
+        >
+          <thead>
+            <tr style="background-color: #252525">
+              <th style="padding: 10px; border: 1px solid #333">Lunedi</th>
+              <th style="padding: 10px; border: 1px solid #333">Martedi</th>
+              <th style="padding: 10px; border: 1px solid #333">Mercoledi</th>
+              <th style="padding: 10px; border: 1px solid #333">Giovedi</th>
+              <th style="padding: 10px; border: 1px solid #333">Venerdi</th>
+              <th style="padding: 10px; border: 1px solid #333">Sabato</th>
+              <th style="padding: 10px; border: 1px solid #333">Domenica</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding: 8px; border: 1px solid #333">Quadri (R)</td>
+              <td style="padding: 8px; border: 1px solid #333"></td>
+              <td style="padding: 8px; border: 1px solid #333">Schiena</td>
+              <td style="padding: 8px; border: 1px solid #333"></td>
+              <td style="padding: 8px; border: 1px solid #333">Glutei (S)</td>
+              <td style="padding: 8px; border: 1px solid #333">Petto</td>
+              <td style="padding: 8px; border: 1px solid #333"></td>
+            </tr>
+            <tr>
+              <td style="padding: 8px; border: 1px solid #333">Femorali (R)</td>
+              <td style="padding: 8px; border: 1px solid #333"></td>
+              <td style="padding: 8px; border: 1px solid #333">Spalle</td>
+              <td style="padding: 8px; border: 1px solid #333"></td>
+              <td style="padding: 8px; border: 1px solid #333">Femorali (S)</td>
+              <td style="padding: 8px; border: 1px solid #333">Spalle</td>
+              <td style="padding: 8px; border: 1px solid #333"></td>
+            </tr>
+            <tr>
+              <td style="padding: 8px; border: 1px solid #333">Glutei (R)</td>
+              <td style="padding: 8px; border: 1px solid #333"></td>
+              <td style="padding: 8px; border: 1px solid #333">Tricipiti</td>
+              <td style="padding: 8px; border: 1px solid #333"></td>
+              <td style="padding: 8px; border: 1px solid #333">Quadri (S)</td>
+              <td style="padding: 8px; border: 1px solid #333">Bicipiti</td>
+              <td style="padding: 8px; border: 1px solid #333"></td>
+            </tr>
+            <tr style="font-weight: bold">
+              <td style="padding: 8px; border: 1px solid #333; color: #ff5252">
+                ❌ 2
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #ff5252">
+                ❌ 1/3/4
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #ff5252">
+                ❌ 1/2/6
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #ff5252">
+                ❌ 1
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #ff5252">
+                ❌ 2/3/5/7
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #ff5252">
+                ❌ 1/4/2/5/6
+              </td>
+              <td style="padding: 8px; border: 1px solid #333; color: #ff5252">
+                ❌ 4/1/2/3/5/6
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2 style="font-size: 20px; color: #ffffff; margin-bottom: 10px">
+          Step 5 Scelta complementari e sistema di valutazione per l'allenamento
+        </h2>
+        <p style="font-size: 13px; margin-bottom: 10px">
+          Per bilanciare i diversi fasci muscolari bisogna scegliere
+          complementari che vadano a stimolarli per questo bisogna analizzare
+          dove stiamo andando a colpire con gli esercizi delle split:
+        </p>
+
+        <div style="font-size: 13px; margin-bottom: 20px">
+          <div style="color: #ffb74d">
+            ▼ = Attivazione bassa (muscolo coinvolto minimamente o
+            stabilizzante)
+          </div>
+          <div style="color: #ffb74d">
+            ▼▼ = Attivazione moderata (muscolo secondario che contribuisce)
+          </div>
+          <div style="color: #ffb74d">
+            ▼▼▼ = Attivazione elevata (muscolo che riceve il massimo stimolo)
+          </div>
+        </div>
+
+        <h3
+          style="
+            font-size: 16px;
+            color: #ffffff;
+            border-left: 4px solid #ffb74d;
+            padding-left: 10px;
+          "
+        >
+          Petto SPLIT 1 - 2/12/15
+        </h3>
+        <table
+          style="
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            margin-bottom: 20px;
+            text-align: left;
+          "
+        >
+          <tr style="background-color: #1a1a1a">
+            <th style="padding: 6px; border: 1px solid #333">SPLIT 1</th>
+            <th style="padding: 6px; border: 1px solid #333">Chest press</th>
+            <th style="padding: 6px; border: 1px solid #333">Spinte 30°</th>
+            <th style="padding: 6px; border: 1px solid #333">Croci dicalvi</th>
+            <th style="padding: 6px; border: 1px solid #333">
+              Chest elettrico
+            </th>
+          </tr>
+          <tr>
+            <td style="padding: 6px; border: 1px solid #333">Clavicolare</td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+          </tr>
+          <tr>
+            <td style="padding: 6px; border: 1px solid #333">Sterno costale</td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+          </tr>
+          <tr>
+            <td style="padding: 6px; border: 1px solid #333">
+              Addominale basso
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼
+            </td>
+          </tr>
+        </table>
+
+        <h3
+          style="
+            font-size: 16px;
+            color: #ffffff;
+            border-left: 4px solid #ffb74d;
+            padding-left: 10px;
+          "
+        >
+          Dorso
+        </h3>
+        <table
+          style="
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            margin-bottom: 20px;
+          "
+        >
+          <tr style="background-color: #1a1a1a">
+            <th style="padding: 6px; border: 1px solid #333">SPLIT 1</th>
+            <th style="padding: 6px; border: 1px solid #333">
+              T bar triangolo
+            </th>
+            <th style="padding: 6px; border: 1px solid #333">Lat machine</th>
+            <th style="padding: 6px; border: 1px solid #333">Reverse fly</th>
+            <th style="padding: 6px; border: 1px solid #333">Face pull</th>
+          </tr>
+          <tr>
+            <td style="padding: 6px; border: 1px solid #333">Romboidi</td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+          </tr>
+          <tr>
+            <td style="padding: 6px; border: 1px solid #333">Dorsali</td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼
+            </td>
+          </tr>
+          <tr>
+            <td style="padding: 6px; border: 1px solid #333">Trapezi</td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+          </tr>
+        </table>
+
+        <h3
+          style="
+            font-size: 16px;
+            color: #ffffff;
+            border-left: 4px solid #ffb74d;
+            padding-left: 10px;
+          "
+        >
+          Quadricipiti
+        </h3>
+        <table
+          style="
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            margin-bottom: 20px;
+          "
+        >
+          <tr style="background-color: #1a1a1a">
+            <th style="padding: 6px; border: 1px solid #333"></th>
+            <th style="padding: 6px; border: 1px solid #333">Belt Squat</th>
+            <th style="padding: 6px; border: 1px solid #333">Hack Squat</th>
+            <th style="padding: 6px; border: 1px solid #333">Leg Extension</th>
+          </tr>
+          <tr>
+            <td style="padding: 6px; border: 1px solid #333">Vasto laterale</td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+          </tr>
+          <tr>
+            <td style="padding: 6px; border: 1px solid #333">Retto femorale</td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+          </tr>
+          <tr>
+            <td style="padding: 6px; border: 1px solid #333">Vasto mediale</td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+          </tr>
+          <tr>
+            <td style="padding: 6px; border: 1px solid #333">Glutei</td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼ ▼ ▼
+            </td>
+            <td style="padding: 6px; border: 1px solid #333; color: #ffb74d">
+              ▼
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>

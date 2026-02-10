@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pilastro 2</title>
+    <link rel="icon" type="image/x-icon" href="../Asset/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../Source/style.css" />
+    <style>
+      .page {
+        padding: 24px;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      .icon-title {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .red {
+        color: #ff3c3c;
+        font-weight: bold;
+      }
+
+      .section {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 24px;
+        margin-bottom: 40px;
+      }
+
+      .box {
+        background: #151515;
+        border-radius: 8px;
+        padding: 18px;
+      }
+
+      ul {
+        padding-left: 18px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      /* WK BOX */
+      .weeks {
+        display: flex;
+        gap: 10px;
+        margin-top: 12px;
+        justify-content: center;
+      }
+
+      .week {
+        width: 70px;
+        height: 80px;
+        background: #ff3c3c;
+        color: #fff;
+        border-radius: 6px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        text-align: center;
+        font-size: 13px;
+      }
+
+      .week span {
+        font-size: 11px;
+        font-weight: normal;
+        margin-top: 4px;
+      }
+
+      .white {
+        background: #f0f0f0;
+        color: #000;
+      }
+
+      .phase {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .note {
+        text-align: center;
+        margin-top: 10px;
+        font-size: 13px;
+      }
+
+      /* BOTTOM */
+      .bottom {
+        background: #151515;
+        border-radius: 8px;
+        padding: 20px;
+      }
+
+      .logic li {
+        margin-bottom: 8px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="banner">
+      <img src="../Asset/alpha-prjct-wide.png" alt="Alpha Prjct Banner" />
+    </div>
+    <div class="page">
+      <!-- TITOLO -->
+      <div class="icon-title">
+        <h1>🏛️ Progressione nel Tempo:</h1>
+      </div>
+
+      <p class="red">Migliora la tua performance:</p>
+      <ol>
+        <li>Usare più peso per le stesse rep che facciamo</li>
+        <li>Fare più rep usando lo stesso peso</li>
+      </ol>
+
+      <p>
+        Da neofiti raggiungere questi obiettivi è facile ma nel tempo si
+        presenterà un muro.<br />
+        <strong>Come lo superiamo?</strong>
+      </p>
+
+      <p>
+        Con un <strong>Programma strutturato</strong> e pensato sul
+        <span class="red">Breve Medio e Lungo</span> periodo che ci permetta di
+        <span class="red">Migliorare la performance</span>.
+      </p>
+
+      <p>
+        Scegli <strong>2 esercizi</strong> (adatti a sprigionare molta forza)
+        per ogni gruppo muscolare mantenendo almeno per un periodo
+        <strong>WL/6–8 Mesi</strong> dove andremo a fare progressioni.
+      </p>
+
+      <!-- SEZIONE FASI -->
+      <div class="section">
+        <!-- FASE VOLUME -->
+        <div class="box phase">
+          <h2>Fase di <span class="red">Volume</span></h2>
+          <div class="weeks">
+            <div class="week">WK1<span>8x8</span></div>
+            <div class="week">WK2<span>8x4</span></div>
+            <div class="week white"></div>
+            <div class="week">WK3<span>8x4</span></div>
+            <div class="week">WK4<span>8x5</span></div>
+          </div>
+        </div>
+
+        <div class="box phase">
+          <h2>Fase di <span class="red">Conversione</span></h2>
+          <div class="weeks">
+            <div class="week">WK5<span>9x8</span></div>
+            <div class="week">WK6<span>9x4</span></div>
+            <div class="week">WK7<span>10x3</span></div>
+            <div class="week">WK8<span>10x4</span></div>
+          </div>
+          <div class="note red">
+            dopo il Week 8 aumenta il carico<br />
+            e riparti da un 8x8
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom">
+        <h2>Modulazione del Volume e dell'Intensità:</h2>
+
+        <p>
+          Inizia da una <span class="red">Fase di Volume</span>
+          (la prima tra le sopra elencate) ti tuo obiettivo qui è quello di
+          aumentare il volume mantenendo una tecnica pulita x4 settimane.
+        </p>
+
+        <p>
+          Passa ad una <span class="red">Fase di Conversione</span>
+          (la seconda tra le fasi elencate) qui andrai ad abbassare il volume
+          sui singoli distretti per poi aumentare le ripetizioni.
+        </p>
+
+        <p>
+          Questo porterà ad un adattamento da parte del muscolo che si
+          convertirà alla fine della seconda fase in un aumento di forza. Al
+          termine del Week 8 riparti dal Week 1 ma aumentando i carichi.
+        </p>
+
+        <h3>Logica:</h3>
+        <ol class="logic">
+          <li>Rendo un carico facile con un alto <strong>Volume</strong></li>
+          <li>
+            Abbasso il volume totale ma alzo le <strong>Ripetizioni</strong>
+          </li>
+          <li>
+            Abbasso le ripetizioni ma alzo il <strong>Carico</strong> e
+            ricomincio
+          </li>
+        </ol>
+      </div>
+    </div>
+  </body>
+</html>
