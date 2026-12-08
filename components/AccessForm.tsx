@@ -4,12 +4,8 @@ import { faEye, faEyeSlash } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { useRouter } from "next/navigation";
 import { useRef, useState, type KeyboardEvent } from "react";
-import {
-  ACCESS_AREAS,
-  grantAccess,
-  isValidCode,
-  type AccessArea,
-} from "@/lib/access";
+import { login } from "@/app/actions/access";
+import type { AccessArea } from "@/lib/access-areas";
 
 type Message = { id: number; kind: "errore" | "success"; text: string };
 
@@ -23,7 +19,7 @@ interface AccessFormProps {
   inputGroupClassName?: string;
 }
 
-/** Modulo di inserimento del codice (porting di Source/access*.js). */
+/** Modulo di inserimento del codice: la verifica avviene sul server (app/actions/access.ts). */
 export function AccessForm({
   area,
   title,
@@ -38,23 +34,36 @@ export function AccessForm({
   const [visible, setVisible] = useState(false);
   const [message, setMessage] = useState<Message | null>(null);
 
-  async function verify() {
-    const id = (message?.id ?? 0) + 1;
+  const [pending, setPending] = useState(false);
 
-    if (await isValidCode(area, code)) {
+  async function verify() {
+    if (pending) return;
+    const id = (message?.id ?? 0) + 1;
+    setPending(true);
+    const result = await login(area, code);
+
+    if (result.ok) {
       setMessage({
         id,
         kind: "success",
         text: "Accesso consentito! Reindirizzamento...",
       });
-      grantAccess(area);
-      setTimeout(() => router.push(ACCESS_AREAS[area].homePath), 1000);
-    } else {
-      // Nuovo id a ogni tentativo: React rimonta il messaggio e l'animazione riparte.
-      setMessage({ id, kind: "errore", text: "Codice non valido. Riprova." });
-      setCode("");
-      inputRef.current?.focus();
+      setTimeout(() => router.push(result.redirectTo), 1000);
+      return;
     }
+
+    setPending(false);
+    // Nuovo id a ogni tentativo: React rimonta il messaggio e l'animazione riparte.
+    setMessage({
+      id,
+      kind: "errore",
+      text:
+        result.error === "server"
+          ? "Errore del server. Riprova più tardi."
+          : "Codice non valido. Riprova.",
+    });
+    setCode("");
+    inputRef.current?.focus();
   }
 
   function onKeyDown(event: KeyboardEvent<HTMLInputElement>) {

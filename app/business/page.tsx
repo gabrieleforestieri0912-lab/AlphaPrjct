@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AccessGuard } from "@/components/AccessGuard";
 import { VideoBanner } from "@/components/banners";
 import "./business.css";
 
@@ -8,7 +7,7 @@ export const metadata: Metadata = { title: "ALPHA PRJCT BUSINESS ROOM" };
 
 export default function BusinessPage() {
   return (
-    <AccessGuard area="business" redirectTo="/">
+    <>
       <div className="theme-business">
         <VideoBanner />
         <div className="page-container">
@@ -113,6 +112,6 @@ export default function BusinessPage() {
           </div>
         </div>
       </div>
-    </AccessGuard>
+    </>
   );
 }

@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AccessGuard } from "@/components/AccessGuard";
 import { SiteBanner } from "@/components/banners";
 
 export const metadata: Metadata = { title: "ALPHA PRJCT" };
 
 export default function HomePage() {
   return (
-    <AccessGuard area="standard" redirectTo="/">
+    <>
       <SiteBanner />
       <div className="page-container">
         <div className="card card-center">
@@ -109,6 +108,6 @@ export default function HomePage() {
           </div>
         </div>
       </div>
-    </AccessGuard>
+    </>
   );
 }

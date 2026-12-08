@@ -4,6 +4,9 @@ Sito ALPHA PRJCT realizzato con [Next.js](https://nextjs.org) (App Router) e Typ
 
 ## Avvio
 
+Copia `.env.example` in `.env` e compila i codici di accesso e `SESSION_SECRET`
+(sull'hosting, ad es. Vercel, imposta le stesse variabili d'ambiente).
+
 ```bash
 npm install
 npm run dev        # sviluppo su http://localhost:3000
@@ -27,8 +30,11 @@ app/                     una cartella per pagina (page.tsx, più page.css se la 
   warrior-body/…         /warrior-body/*   allenamento, alimentazione, integrazione
   globals.css            stili comuni (ex Source/style.css)
   business/business.css  tema blu della Business Room (ex Source/business.css)
-components/              banner, modulo di accesso, guardia di accesso, popup dei vantaggi
-lib/                     verifica del codice di accesso e rilevamento dell'area business
+app/actions/access.ts    Server Action che verifica il codice e apre la sessione
+proxy.ts                 protegge le pagine riservate prima che vengano servite
+components/              banner, modulo di accesso, popup dei vantaggi
+lib/access-areas.ts      quali pagine richiedono quale codice
+lib/auth.ts              verifica dei codici e cookie di sessione firmati (solo server)
 public/assets/           immagini e video (ex Asset/)
 ```
 
@@ -38,5 +44,14 @@ Le pagine condivise tra area standard e Business Room mostrano la variante busin
 I vecchi indirizzi del sito statico (es. `/Item/start.html`, `/Asset/…`) vengono reindirizzati
 alle nuove route tramite `next.config.ts`.
 
-> Nota: il controllo del codice di accesso avviene nel browser (hash SHA-256 + `sessionStorage`),
-> esattamente come nella versione statica. Non è una protezione reale dei contenuti.
+## Accesso
+
+- Il codice viene verificato sul server confrontandolo con le variabili del `.env`
+  (`ACCESS_CODE`/`BUSINESS_ACCESS_CODE` in chiaro, oppure i loro SHA-256 in `*_HASH`).
+- Se è corretto viene impostato un cookie `httpOnly` firmato con `SESSION_SECRET`, valido 24 ore.
+- `proxy.ts` controlla il cookie a ogni richiesta: senza sessione valida si torna al modulo di accesso.
+  - Pubbliche: `/` e `/business/access`.
+  - Solo codice standard: `/home`.
+  - Solo codice Business Room: `/business`, `/item/business-info` e i corsi presenti solo lì.
+  - Tutte le altre pagine: uno qualsiasi dei due codici.
+- Le regole sono in `lib/access-areas.ts`.
