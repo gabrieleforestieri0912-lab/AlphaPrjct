@@ -1,0 +1,629 @@
+/*
+ * Tema della Business Room (ex Source/business.css).
+ * Tutte le regole hanno scope su .theme-business, così non interferiscono con
+ * le altre pagine; globals.css resta comunque caricato sotto.
+ */
+
+.theme-business * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.theme-business {
+  font-family: var(--font-montserrat), "Montserrat", sans-serif;
+  background-color: #111111;
+  color: #ffffff;
+}
+
+.theme-business .page-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  gap: 24px;
+}
+
+.theme-business .banner {
+  width: 100%;
+  background-color: #000000;
+}
+
+.theme-business .banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.theme-business .page-title {
+  display: flex;
+  width: 100%;
+  max-width: 800px;
+  font-size: 40px;
+  font-weight: 700;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.theme-business .page-title-wide {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  font-size: 40px;
+  font-weight: 700;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.theme-business .cards-row {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+}
+
+.theme-business .left-column {
+  flex: 2.2;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.theme-business .right-column {
+  flex: 1.4;
+}
+
+.theme-business .card {
+  background-color: #111111;
+  border-radius: 15px;
+  padding: 16px 20px;
+  border: 2px solid #333333;
+}
+
+.theme-business .card-center {
+  width: 100%;
+}
+
+.theme-business .card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.theme-business .card-header-icon {
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-business .card-header-icon path {
+  fill: #3b82f6;
+}
+
+.theme-business .card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #3b82f6;
+}
+
+.theme-business .menu-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.theme-business .menu-list h2 {
+  font-size: 20px;
+  color: #3b82f6;
+  margin-bottom: 12px;
+}
+
+.theme-business .info-list h2 {
+  font-size: 20px;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.theme-business .menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.theme-business .menu-item:hover {
+  background-color: #202020;
+}
+
+.theme-business .menu-fill:hover {
+  background-color: rgba(76, 76, 76, 0.5);
+}
+
+.theme-business .menu-item-icon {
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-business .menu-item-icon path {
+  fill: #60a5fa;
+}
+
+.theme-business .menu-item-text {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #f0dcdc;
+}
+
+.theme-business .wrapper-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-top: 30px;
+  gap: 50px;
+}
+
+.theme-business .container-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px;
+  gap: 30px;
+}
+
+.theme-business .page-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding-top: 30px;
+  gap: 30px;
+}
+
+.theme-business .text-content {
+  width: 100%;
+  max-width: 800px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #d0d0d0;
+}
+
+.theme-business .link-course {
+  width: 100%;
+  max-width: 800px;
+  padding: 16px 14px;
+  border-radius: 10px;
+  background-color: #4a211c;
+}
+
+.theme-business .link-course a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.theme-business .link-course a:hover {
+  text-decoration: underline;
+}
+
+.theme-business .section-title {
+  display: flex;
+  width: 100%;
+  max-width: 700px;
+  font-size: 28px;
+  font-weight: 700;
+  align-items: flex-start;
+  color: #ffffff;
+}
+
+.theme-business .courses-columns {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 800px;
+  gap: 200px;
+  margin-bottom: 40px;
+}
+
+.theme-business .courses-column {
+  min-width: 260px;
+}
+
+.theme-business .courses-column h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  gap: 5px;
+}
+
+.theme-business .courses-column-left path {
+  fill: green;
+}
+
+.theme-business .courses-column-right path {
+  fill: red;
+}
+
+.theme-business .icon-pill {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-business .courses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 15px;
+}
+
+.theme-business .courses-list-item {
+  padding: 4px 5px;
+  border-radius: 6px;
+  width: auto;
+}
+
+.theme-business .courses-list-item a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-weight: 600;
+  color: #dddddd;
+}
+
+.theme-business .item-icon path {
+  width: 10px;
+  height: 10px;
+}
+
+.theme-business .courses-list-item:hover {
+  background-color: #333333;
+}
+
+.theme-business .cards-grid {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.theme-business .course-card {
+  background-color: #333333;
+  border-radius: 10px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #242424;
+}
+
+.theme-business .course-card-body {
+  padding: 10px 12px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.theme-business .course-title {
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.theme-business .course-card-header {
+  background-color: #000;
+  height: 200px;
+  overflow: hidden;
+}
+
+.theme-business .course-card-header img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.theme-business .course-card:hover {
+  box-shadow: 0 0 10px #444444;
+  transform: translateY(-4px);
+  transition: all 0.3s ease;
+}
+
+.theme-business .page {
+  display: flex;
+  flex-direction: column;
+  max-width: 800px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+.theme-business .page-video {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-business .section-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.theme-business .intro-text p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.theme-business .bold-red {
+  color: #ff5a5a;
+  font-weight: 700;
+}
+
+.theme-business .divider {
+  border-bottom: 1px solid #333333;
+}
+
+.theme-business .rules-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.theme-business .rules-emoji {
+  font-size: 18px;
+}
+
+.theme-business .rules-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.theme-business .rules-intro {
+  font-size: 15px;
+}
+
+.theme-business ol.rules-list,
+.theme-business ol.simple-list {
+  padding-left: 22px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.theme-business ol.rules-list li,
+.theme-business ol.simple-list li {
+  margin-bottom: 8px;
+}
+
+.theme-business .rules-list strong {
+  font-weight: 700;
+}
+
+.theme-business .small-gray {
+  color: #bbbbbb;
+  font-size: 14px;
+}
+
+.theme-business .lost-time {
+  color: #ff5a5a;
+  font-weight: 600;
+}
+
+.theme-business .section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.theme-business .section-header-emoji {
+  font-size: 18px;
+}
+
+.theme-business .section-header-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.theme-business .section-text {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.theme-business .section-text p {
+  margin-bottom: 6px;
+}
+
+.theme-business .section-text .italic {
+  font-style: italic;
+}
+
+.theme-business ul.bullet-list {
+  padding-left: 18px;
+  font-size: 15px;
+  line-height: 1.7;
+  list-style: disc;
+}
+
+.theme-business ul.bullet-list li {
+  margin-bottom: 6px;
+}
+
+.theme-business .highlight-red {
+  color: #ff5a5a;
+  font-weight: 700;
+}
+
+.theme-business .container-video {
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+}
+
+.theme-business .video-banner {
+  width: 100%;
+  height: 100%;
+  max-height: 200px;
+  display: block;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.theme-business .page-service {
+  display: flex;
+  flex-direction: column;
+  max-width: 850px;
+  margin: 50px auto;
+  gap: 20px;
+}
+
+.theme-business .main-title {
+  font-size: 40px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.theme-business .container-service {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.theme-business .service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 850px;
+}
+
+.theme-business .service p {
+  font-size: 16px;
+  line-height: 1.8;
+  font-weight: 650;
+}
+
+.theme-business .container {
+  max-width: 720px;
+  margin: 40px auto;
+}
+
+.theme-business .title-main {
+  margin: 18px 0 12px;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.theme-business .title-big {
+  margin: 18px 0 12px;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.theme-business .title-medium {
+  margin: 32px 0 10px;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.theme-business .paragraph {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+.theme-business .section {
+  margin-top: 26px;
+}
+
+.theme-business .icon-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 18px;
+}
+
+.theme-business .icon-list-item {
+  margin: 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.theme-business .card-blu {
+  background-color: #1e293b;
+  border: none;
+}
+
+.theme-business .title-white {
+  color: #ffffff;
+}
+
+.theme-business .highlight {
+  background-color: #4a211c;
+  font-weight: 700;
+}
+
+.theme-business .highlight-red {
+  background-color: #ff4444;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.theme-business .highlight-yellow {
+  background-color: #ffff88;
+  font-weight: 700;
+  color: yellow;
+}
+
+.theme-business .highlight-orange {
+  background-color: #ffaa44;
+  color: orange;
+  font-weight: 700;
+}
+
+.theme-business .warning {
+  color: #ff4b5c;
+  font-weight: 600;
+}
+
+.theme-business .columns {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+}
+
+.theme-business .columns > div {
+  flex: 1;
+}
+
+.theme-business .immagine {
+  max-width: 400px;
+}
+
+/* Nel tema business le voci di menu non scorrono in hover (regola presente solo in globals.css). */
+.theme-business .menu-item:hover {
+  transform: none;
+}

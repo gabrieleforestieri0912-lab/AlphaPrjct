@@ -1,0 +1,67 @@
+/* Stili specifici della pagina (migrati da WarriorBody/p3.html), con scope su .page-warrior-body-p3 */
+
+.page-warrior-body-p3 .container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+.page-warrior-body-p3 h1,
+.page-warrior-body-p3 h2,
+.page-warrior-body-p3 h3 {
+  color: #ffffff;
+  margin-top: 0;
+}
+
+.page-warrior-body-p3 h1::before {
+  content: "🏛 ";
+}
+
+.page-warrior-body-p3 h2 {
+  margin-top: 40px;
+  border-bottom: 2px solid #333;
+  padding-bottom: 5px;
+}
+
+.page-warrior-body-p3 p {
+  margin: 10px 0;
+}
+
+.page-warrior-body-p3 ul {
+  margin: 10px 0 20px 20px;
+}
+
+.page-warrior-body-p3 .highlight {
+  color: #ffd000;
+  font-weight: bold;
+}
+
+.page-warrior-body-p3 .chart-box {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.page-warrior-body-p3 .chart-box img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.page-warrior-body-p3 .note {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #ffd000;
+}
+
+.page-warrior-body-p3 .footer {
+  grid-column: 1 / -1;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  font-size: 0.95em;
+  color: #cccccc;
+}

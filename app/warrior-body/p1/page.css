@@ -1,0 +1,125 @@
+/* Stili specifici della pagina (migrati da WarriorBody/p1.html), con scope su .page-warrior-body-p1 */
+
+.page-warrior-body-p1 .container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.page-warrior-body-p1 .box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #1a1a1a;
+  border-radius: 8px;
+  padding: 16px;
+  gap: 10px;
+}
+
+.page-warrior-body-p1 .highlight {
+  color: #9cff57;
+  font-weight: bold;
+}
+
+.page-warrior-body-p1 ul {
+  padding-left: 18px;
+}
+
+.page-warrior-body-p1 .bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 220px;
+  margin: 10px 0 30px 0;
+}
+
+.page-warrior-body-p1 .bar {
+  width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  color: #000;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 4px 4px 0 0;
+}
+
+.page-warrior-body-p1 .bar.red {
+  background: #ff4b4b;
+  height: 70px;
+}
+.page-warrior-body-p1 .bar.yellow {
+  background: #ffd84b;
+  height: 120px;
+}
+.page-warrior-body-p1 .bar.green {
+  background: #7dff6b;
+  height: 160px;
+}
+.page-warrior-body-p1 .bar.blue {
+  background: #5bb6ff;
+  height: 200px;
+}
+
+.page-warrior-body-p1 .bar span {
+  margin-bottom: 4px;
+}
+
+.page-warrior-body-p1 .pie {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #ff4b4b 0% 20%,
+    #ffd84b 20% 40%,
+    #7dff6b 40% 60%,
+    #5bb6ff 60% 80%,
+    #b56bff 80% 100%
+  );
+  margin: 20px auto;
+}
+
+.page-warrior-body-p1 .pie-labels {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+/* TREEMAP */
+.page-warrior-body-p1 .treemap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  height: 260px;
+  margin-top: 10px;
+}
+
+.page-warrior-body-p1 .tree {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  color: #000;
+  border-radius: 6px;
+  text-align: center;
+  padding: 4px;
+}
+
+.page-warrior-body-p1 .red {
+  background: #ff4b4b;
+}
+.page-warrior-body-p1 .green {
+  background: #7dff6b;
+}
+.page-warrior-body-p1 .yellow {
+  background: #ffd84b;
+}
+
+.page-warrior-body-p1 .footer {
+  margin-top: 12px;
+  font-size: 13px;
+}

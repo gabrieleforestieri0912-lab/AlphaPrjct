@@ -1,0 +1,140 @@
+/* Stili specifici della pagina (migrati da WarriorBody/font.html), con scope su .page-warrior-body-font */
+
+.page-warrior-body-font {
+  --bg-color: #121212;
+  --card-bg: #1a1a1a;
+  --text-color: #e0e0e0;
+  --accent-orange: #ff7043;
+  --accent-red: #ff5252;
+  --accent-green: #a5d6a7;
+  --border-color: #333;
+}
+
+.page-warrior-body-font .container {
+  max-width: 900px;
+  width: 100%;
+}
+
+.page-warrior-body-font h2 {
+  font-size: 1.5rem;
+  margin-top: 40px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+
+.page-warrior-body-font .stap-title {
+  color: var(--accent-orange);
+  border-bottom: 2px dotted var(--accent-orange);
+  margin-right: 5px;
+}
+
+.page-warrior-body-font table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background-color: var(--card-bg);
+}
+
+.page-warrior-body-font th,
+.page-warrior-body-font td {
+  border: 1px solid var(--border-color);
+  padding: 12px;
+  text-align: left;
+}
+
+.page-warrior-body-font .center-text {
+  text-align: center;
+}
+
+/* Stap 1 Styles */
+.page-warrior-body-font .anatomy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin: 30px 0;
+  text-align: center;
+}
+
+.page-warrior-body-font .anatomy-box {
+  background: white;
+  color: black;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+/* Stap 3 Styles */
+.page-warrior-body-font .progression-table th {
+  background-color: #252525;
+}
+.page-warrior-body-font .col-1 {
+  background-color: #4a2c2c;
+}
+.page-warrior-body-font .col-2 {
+  background-color: #5d4037;
+}
+.page-warrior-body-font .col-3 {
+  background-color: #558b2f;
+}
+.page-warrior-body-font .col-4 {
+  background-color: #1b5e20;
+}
+
+.page-warrior-body-font .raps-5 {
+  color: #ffab91;
+}
+.page-warrior-body-font .raps-8 {
+  color: #ffcc80;
+}
+.page-warrior-body-font .raps-10 {
+  color: #e6ee9c;
+}
+.page-warrior-body-font .raps-12 {
+  color: #a5d6a7;
+}
+
+/* Layout Stap 4 & 5 */
+.page-warrior-body-font .flex-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.page-warrior-body-font .main-content {
+  flex: 2;
+  min-width: 300px;
+}
+.page-warrior-body-font .sidebar {
+  flex: 1;
+  min-width: 200px;
+  border-left: 1px solid var(--border-color);
+  padding-left: 20px;
+}
+
+.page-warrior-body-font .tag {
+  background: #4a2c2c;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.page-warrior-body-font .warning {
+  color: var(--accent-red);
+  font-weight: bold;
+}
+.page-warrior-body-font .highlight {
+  color: var(--accent-green);
+  border-bottom: 1px solid var(--accent-green);
+}
+
+@media (max-width: 600px) {
+  .page-warrior-body-font .sidebar {
+    border-left: none;
+    padding-left: 0;
+  }
+}
