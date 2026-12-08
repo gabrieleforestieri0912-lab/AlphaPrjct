@@ -9,9 +9,7 @@ export default function WarriorBodyIntegrationPage() {
     <>
       <SiteBanner />
       <section className="container-content">
-        <div className="page-title" style={{ maxWidth: "600px" }}>
-          Integrazioni
-        </div>
+        <div className="page-title page-title-narrow">Integrazioni</div>
         <section className="wrapper-content">
           <div className="info-list">
             <h2>✅ Alimentazione</h2>

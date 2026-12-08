@@ -9,7 +9,7 @@ export default function WarriorBodyProteinPage() {
       <SiteBanner />
       <div className="container">
         <div className="title-big">🥩 Cosa sono:</div>
-        <div className="paragraph" style={{ marginBottom: "32px" }}>
+        <div className="paragraph paragraph-spaced">
           Le proteine in polvere sono integratori derivati da fonti proteiche
           come il siero del latte, utilizzati per supportare la crescita
           muscolare e il recupero.

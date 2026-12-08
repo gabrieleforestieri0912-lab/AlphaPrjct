@@ -73,7 +73,7 @@ export default function ServicesBusinessPage() {
                 💬 DM: “V2”
               </p>
             </div>
-            <div style={{ textAlign: "center", marginTop: "40px" }}>
+            <div className="cta-container">
               <Link href="/business/access" className="cta-business">
                 🚀 ACCEDI AL TEMPLATE DELLA BUSINESS ROOM
               </Link>

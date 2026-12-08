@@ -57,6 +57,170 @@
   margin-bottom: 10px;
 }
 
-/* Stap 3 Styles */
+/* Ex stili inline della pagina */
+.page-warrior-body-font .sheet {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  padding: 20px;
+  line-height: 1.4;
+}
 
-/* Layout Stap 4 & 5 */
+.page-warrior-body-font .phase-title {
+  font-size: 22px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.page-warrior-body-font .phase-title-sm {
+  font-size: 20px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.page-warrior-body-font .step-intro {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.page-warrior-body-font .step-note {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.page-warrior-body-font .legend-intro {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.page-warrior-body-font .legend {
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.page-warrior-body-font .muscle-title {
+  font-size: 16px;
+  color: #ffffff;
+  border-left: 4px solid #ffb74d;
+  padding-left: 10px;
+}
+
+.page-warrior-body-font .text-alert {
+  color: #ff5252;
+}
+
+.page-warrior-body-font .text-activation {
+  color: #ffb74d;
+}
+
+.page-warrior-body-font .text-muted {
+  color: #555;
+}
+
+.page-warrior-body-font .text-bold {
+  font-weight: bold;
+}
+
+.page-warrior-body-font .grid-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  margin-bottom: 30px;
+  border: 1px solid #333;
+  font-size: 15px;
+}
+
+.page-warrior-body-font .week-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 14px;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+}
+
+.page-warrior-body-font .compact-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.page-warrior-body-font .text-left {
+  text-align: left;
+}
+
+.page-warrior-body-font .row-header {
+  background-color: #252525;
+}
+
+.page-warrior-body-font .split-header {
+  background-color: #1a1a1a;
+}
+
+.page-warrior-body-font .cell {
+  padding: 8px;
+  border: 1px solid #333;
+}
+
+.page-warrior-body-font .cell-sm {
+  padding: 6px;
+  border: 1px solid #333;
+}
+
+.page-warrior-body-font .day-cell {
+  padding: 10px;
+  border: 1px solid #333;
+}
+
+.page-warrior-body-font .cell-border {
+  border: 1px solid #333;
+}
+
+.page-warrior-body-font .bg-neutral {
+  background-color: #1a1a1a;
+}
+
+.page-warrior-body-font .bg-exercise-1 {
+  background-color: #4a2c2c;
+}
+
+.page-warrior-body-font .bg-exercise-2 {
+  background-color: #5d4037;
+}
+
+.page-warrior-body-font .bg-exercise-3 {
+  background-color: #558b2f;
+}
+
+.page-warrior-body-font .bg-exercise-4 {
+  background-color: #1b5e20;
+}
+
+.page-warrior-body-font .reps-5 {
+  color: #ffab91;
+}
+
+.page-warrior-body-font .reps-8 {
+  color: #ffcc80;
+}
+
+.page-warrior-body-font .reps-10 {
+  color: #e6ee9c;
+}
+
+.page-warrior-body-font .reps-12 {
+  color: #a5d6a7;
+}
+
+.page-warrior-body-font .tag {
+  background-color: #4a2c2c;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.page-warrior-body-font .tag-recovery {
+  color: #a5d6a7;
+  border-bottom: 1px solid #a5d6a7;
+}

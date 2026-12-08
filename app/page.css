@@ -126,7 +126,6 @@
   border-radius: 8px;
   margin-top: 20px;
   border-left: 4px solid #ff4444;
-  display: none;
   animation: page-access-shake 0.5s ease-in-out;
 }
 
@@ -150,5 +149,4 @@
   border-radius: 8px;
   margin-top: 20px;
   border-left: 4px solid #0a5700;
-  display: none;
 }

@@ -5,17 +5,6 @@ import { useIsBusiness } from "@/lib/use-is-business";
 
 type Benefit = "wallpaper" | "prerelease";
 
-const downloadLinkStyle = {
-  color: "#fff",
-  textDecoration: "underline",
-} as const;
-const thumbnailStyle = {
-  maxWidth: "100px",
-  height: "auto",
-  display: "block",
-  margin: "10px auto",
-} as const;
-
 /** Voci di "Vantaggi esclusivi" con il popup di dettaglio (ex script inline di Item/benefits.html). */
 export function BenefitsMenu() {
   const isBusiness = useIsBusiness();
@@ -26,7 +15,7 @@ export function BenefitsMenu() {
     setOpen(benefit);
   };
   const close = () => setOpen(null);
-  const visible = open ? { display: "block" } : undefined;
+  const openClass = open ? " is-open" : "";
 
   return (
     <>
@@ -50,8 +39,8 @@ export function BenefitsMenu() {
           </div>
         </div>
       </div>
-      <div className="overlay" style={visible} onClick={close}></div>
-      <div className="popup" style={visible}>
+      <div className={`overlay${openClass}`} onClick={close}></div>
+      <div className={`popup${openClass}`}>
         <div className="popup-content">
           <span className="close-button" onClick={close}>
             ×
@@ -63,12 +52,12 @@ export function BenefitsMenu() {
                 <a
                   href="/assets/download.jpeg"
                   download="alpha_prjct_wallpaper.png"
-                  style={downloadLinkStyle}
+                  className="popup-download"
                 >
                   <img
                     src="/assets/download.jpeg"
                     alt="Sfondo Ufficiale Alpha Prjct"
-                    style={thumbnailStyle}
+                    className="popup-thumbnail"
                   />
                   <p>Clicca sull'immagine per scaricare lo sfondo ufficiale!</p>
                 </a>
@@ -76,12 +65,12 @@ export function BenefitsMenu() {
                   <a
                     href="/assets/business-download.jpeg"
                     download="business_alpha_prjct_wallpaper.png"
-                    style={{ ...downloadLinkStyle, marginTop: "15px" }}
+                    className="popup-download popup-download-business"
                   >
                     <img
                       src="/assets/business-download.jpeg"
                       alt="Sfondo Ufficiale Business Alpha Prjct"
-                      style={thumbnailStyle}
+                      className="popup-thumbnail"
                     />
                     <p>Clicca per scaricare lo sfondo Business!</p>
                   </a>
@@ -91,7 +80,7 @@ export function BenefitsMenu() {
             {open === "prerelease" && (
               <>
                 <h3>Pre-release Esclusiva</h3>
-                <p style={{ margin: "20px 0" }}>
+                <p className="popup-text">
                   Quando entri nella community hai un vantaggio reale: sei il
                   primo a sapere quando lancio qualcosa. Ricevi tutto in
                   anteprima, molto prima che lo comunichi su Instagram. Così, se

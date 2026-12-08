@@ -1,0 +1,134 @@
+/* Stili della pagina Step (ex stili inline), con scope su .page-warrior-body-step */
+
+.page-warrior-body-step .sheet {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  padding: 20px;
+  line-height: 1.5;
+}
+
+.page-warrior-body-step .step-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.page-warrior-body-step .step-intro {
+  margin-bottom: 20px;
+}
+
+.page-warrior-body-step .block-title {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.page-warrior-body-step .block-text {
+  margin-bottom: 15px;
+}
+
+.page-warrior-body-step .side-title {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.page-warrior-body-step .text-alert {
+  color: #ff5252;
+}
+
+.page-warrior-body-step .text-muted {
+  color: #555;
+}
+
+.page-warrior-body-step .text-bold {
+  font-weight: bold;
+}
+
+.page-warrior-body-step .grid-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  margin-bottom: 40px;
+  border: 1px solid #333;
+}
+
+.page-warrior-body-step .row-header {
+  background-color: #1e1e1e;
+}
+
+.page-warrior-body-step .cell {
+  padding: 12px;
+  border: 1px solid #333;
+}
+
+.page-warrior-body-step .bg-exercise-1 {
+  background-color: #4a1c1c;
+}
+
+.page-warrior-body-step .bg-exercise-2 {
+  background-color: #4d3319;
+}
+
+.page-warrior-body-step .bg-exercise-3 {
+  background-color: #4d4d19;
+}
+
+.page-warrior-body-step .bg-exercise-4 {
+  background-color: #1c3d2d;
+}
+
+.page-warrior-body-step .reps-5 {
+  color: #ff8a80;
+}
+
+.page-warrior-body-step .reps-8 {
+  color: #ffd180;
+}
+
+.page-warrior-body-step .reps-10 {
+  color: #ffff8d;
+}
+
+.page-warrior-body-step .reps-12 {
+  color: #b9f6ca;
+}
+
+.page-warrior-body-step .two-columns {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.page-warrior-body-step .main-column {
+  width: 65%;
+}
+
+.page-warrior-body-step .side-column {
+  width: 30%;
+}
+
+.page-warrior-body-step .checklist-item {
+  margin-bottom: 10px;
+}
+
+.page-warrior-body-step .checklist-box {
+  transform: scale(1.2);
+  margin-right: 10px;
+}
+
+.page-warrior-body-step .checklist-label {
+  background-color: #4a2c2c;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.page-warrior-body-step .tag {
+  background-color: #4a2c2c;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.page-warrior-body-step .tag-recovery {
+  background-color: #1b3a2a;
+  color: #b9f6ca;
+  padding: 2px 6px;
+}

@@ -72,7 +72,7 @@ export default function WarriorBodyP3Page() {
               35% tra lavori di forza e isolamento
             </p>
           </div>
-          <div className="chart-box" style={{ marginTop: "30px" }}>
+          <div className="chart-box chart-box-spaced">
             <h3>Esempio su 15 Serie</h3>
             <p>1° Esercizio: 4x5 (Forza) 25%</p>
             <p>2° Esercizio: 4x8 (Ipertrofia) 25%</p>

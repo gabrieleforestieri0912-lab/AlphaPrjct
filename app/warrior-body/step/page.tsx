@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { SiteBanner } from "@/components/banners";
 import { MenuItem } from "@/components/MenuItem";
+import "./page.css";
 
 export const metadata: Metadata = { title: "Volume Divisione Muscolare" };
 
 export default function WarriorBodyStepPage() {
   return (
-    <>
+    <div className="page-warrior-body-step">
       <SiteBanner />
       <div className="main-container">
         <div className="header-section">
@@ -46,199 +47,57 @@ export default function WarriorBodyStepPage() {
             <div className="muscle-card red-tint">Pettorali</div>
           </div>
         </div>
-        <div
-          style={{
-            backgroundColor: "#121212",
-            color: "#e0e0e0",
-            fontFamily: '"Segoe UI", Arial, sans-serif',
-            padding: "20px",
-            lineHeight: "1.5",
-          }}
-        >
-          <h2 style={{ fontSize: "24px", marginBottom: "10px" }}>
-            Step 2 Distribuzione dei lavori
-          </h2>
-          <p style={{ marginBottom: "20px" }}>
+        <div className="sheet">
+          <h2 className="step-title">Step 2 Distribuzione dei lavori</h2>
+          <p className="step-intro">
             Il primo esercizio che andremo a fare inerente ad un gruppo
             muscolare va sempre incentrato su lavori prettamente di forza che
             poi si spostano su lavori di ipertrofia arrivando agli esercizi di
             isolamento per i muscoli più piccoli evita i lavori di forza{" "}
-            <span style={{ color: "#ff5252" }}>!</span>
+            <span className="text-alert">!</span>
           </p>
-          <table
-            style={{
-              width: "100%",
-              borderCollapse: "collapse",
-              textAlign: "center",
-              marginBottom: "40px",
-              border: "1px solid #333",
-            }}
-          >
+          <table className="grid-table">
             <thead>
-              <tr style={{ backgroundColor: "#1e1e1e" }}>
-                <th style={{ padding: "12px", border: "1px solid #333" }}>+</th>
-                <th
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    backgroundColor: "#4a1c1c",
-                  }}
-                >
-                  1° esercizio
-                </th>
-                <th
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    backgroundColor: "#4d3319",
-                  }}
-                >
-                  2° esercizio
-                </th>
-                <th
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    backgroundColor: "#4d4d19",
-                  }}
-                >
-                  3° esercizio
-                </th>
-                <th
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    backgroundColor: "#1c3d2d",
-                  }}
-                >
-                  4° esercizio
-                </th>
-                <th style={{ padding: "12px", border: "1px solid #333" }}>-</th>
+              <tr className="row-header">
+                <th className="cell">+</th>
+                <th className="cell bg-exercise-1">1° esercizio</th>
+                <th className="cell bg-exercise-2">2° esercizio</th>
+                <th className="cell bg-exercise-3">3° esercizio</th>
+                <th className="cell bg-exercise-4">4° esercizio</th>
+                <th className="cell">-</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    fontWeight: "bold",
-                  }}
-                >
-                  Lav di forza
-                </td>
-                <td style={{ padding: "12px", border: "1px solid #333" }}></td>
-                <td style={{ padding: "12px", border: "1px solid #333" }}></td>
-                <td style={{ padding: "12px", border: "1px solid #333" }}></td>
-                <td style={{ padding: "12px", border: "1px solid #333" }}></td>
-                <td
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    fontWeight: "bold",
-                  }}
-                >
-                  Lav Isolament
-                </td>
+                <td className="cell text-bold">Lav di forza</td>
+                <td className="cell"></td>
+                <td className="cell"></td>
+                <td className="cell"></td>
+                <td className="cell"></td>
+                <td className="cell text-bold">Lav Isolament</td>
               </tr>
               <tr>
-                <td style={{ padding: "12px", border: "1px solid #333" }}>
-                  Muscoli grandi
-                </td>
-                <td
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    color: "#ff8a80",
-                  }}
-                >
-                  5 Raps
-                </td>
-                <td
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    color: "#ffd180",
-                  }}
-                >
-                  8 Raps
-                </td>
-                <td
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    color: "#ffff8d",
-                  }}
-                >
-                  10 Raps
-                </td>
-                <td
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    color: "#b9f6ca",
-                  }}
-                >
-                  12+ Raps
-                </td>
-                <td style={{ padding: "12px", border: "1px solid #333" }}></td>
+                <td className="cell">Muscoli grandi</td>
+                <td className="cell reps-5">5 Raps</td>
+                <td className="cell reps-8">8 Raps</td>
+                <td className="cell reps-10">10 Raps</td>
+                <td className="cell reps-12">12+ Raps</td>
+                <td className="cell"></td>
               </tr>
               <tr>
-                <td style={{ padding: "12px", border: "1px solid #333" }}>
-                  Muscoli piccoli
-                </td>
-                <td
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    color: "#ff8a80",
-                  }}
-                >
-                  8 Raps
-                </td>
-                <td
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    color: "#ffd180",
-                  }}
-                >
-                  10 Raps
-                </td>
-                <td
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    color: "#ffff8d",
-                  }}
-                >
-                  12+ Raps
-                </td>
-                <td
-                  style={{
-                    padding: "12px",
-                    border: "1px solid #333",
-                    color: "#555",
-                  }}
-                >
-                  {"/////"}
-                </td>
-                <td style={{ padding: "12px", border: "1px solid #333" }}></td>
+                <td className="cell">Muscoli piccoli</td>
+                <td className="cell reps-5">8 Raps</td>
+                <td className="cell reps-8">10 Raps</td>
+                <td className="cell reps-10">12+ Raps</td>
+                <td className="cell text-muted">{"/////"}</td>
+                <td className="cell"></td>
               </tr>
             </tbody>
           </table>
-          <div
-            style={{
-              display: "flex",
-              justifyContent: "space-between",
-              marginBottom: "40px",
-            }}
-          >
-            <div style={{ width: "65%" }}>
-              <h2 style={{ fontSize: "24px", marginBottom: "15px" }}>
-                Step 3 Tecnica corretta..
-              </h2>
-              <p style={{ marginBottom: "15px" }}>
+          <div className="two-columns">
+            <div className="main-column">
+              <h2 className="block-title">Step 3 Tecnica corretta..</h2>
+              <p className="block-text">
                 Ogni 1/2 settimana registra l'esecuzione degli esercizi
                 principali per non far calare questo parametro
               </p>
@@ -247,91 +106,40 @@ export default function WarriorBodyStepPage() {
                 far calare questo parametro
               </p>
             </div>
-            <div style={{ width: "30%" }}>
-              <h3 style={{ fontSize: "20px", marginBottom: "15px" }}>
-                Revisione Mensile
-              </h3>
-              <div style={{ marginBottom: "10px" }}>
-                <input
-                  type="checkbox"
-                  id="rev1"
-                  style={{ transform: "scale(1.2)", marginRight: "10px" }}
-                />{" "}
-                <label
-                  htmlFor="rev1"
-                  style={{
-                    backgroundColor: "#4a2c2c",
-                    padding: "2px 8px",
-                    borderRadius: "3px",
-                  }}
-                >
+            <div className="side-column">
+              <h3 className="side-title">Revisione Mensile</h3>
+              <div className="checklist-item">
+                <input type="checkbox" id="rev1" className="checklist-box" />{" "}
+                <label htmlFor="rev1" className="checklist-label">
                   Revisionato
                 </label>
               </div>
               <div>
-                <input
-                  type="checkbox"
-                  id="rev2"
-                  style={{ transform: "scale(1.2)", marginRight: "10px" }}
-                />{" "}
-                <label
-                  htmlFor="rev2"
-                  style={{
-                    backgroundColor: "#4a2c2c",
-                    padding: "2px 8px",
-                    borderRadius: "3px",
-                  }}
-                >
+                <input type="checkbox" id="rev2" className="checklist-box" />{" "}
+                <label htmlFor="rev2" className="checklist-label">
                   Revisionato
                 </label>
               </div>
             </div>
           </div>
-          <h2 style={{ fontSize: "24px", marginBottom: "15px" }}>
-            Step 4 Split e Giorni di allenamento
-          </h2>
-          <p style={{ marginBottom: "15px" }}>
+          <h2 className="block-title">Step 4 Split e Giorni di allenamento</h2>
+          <p className="block-text">
             <strong>Giorni di recupero:</strong> Petto/Gambe/Dorso{" "}
-            <span
-              style={{
-                backgroundColor: "#4a2c2c",
-                padding: "2px 6px",
-                borderRadius: "3px",
-              }}
-            >
-              2/3g
-            </span>{" "}
-               Spalle/Bicipiti/Tricipiti/Polpacci{" "}
-            <span
-              style={{
-                backgroundColor: "#4a2c2c",
-                padding: "2px 6px",
-                borderRadius: "3px",
-              }}
-            >
-              1/2g
-            </span>
+            <span className="tag">2/3g</span>   
+            Spalle/Bicipiti/Tricipiti/Polpacci <span className="tag">1/2g</span>
           </p>
-          <p style={{ marginBottom: "15px" }}>
+          <p className="block-text">
             Nei giorni in cui sei più riposato per via del{" "}
-            <span
-              style={{
-                backgroundColor: "#1b3a2a",
-                color: "#b9f6ca",
-                padding: "2px 6px",
-              }}
-            >
-              "Maggiore Recupero"
-            </span>{" "}
-            allena i muscoli carenti
+            <span className="tag-recovery">"Maggiore Recupero"</span> allena i
+            muscoli carenti
           </p>
           <p>
             Il Gruppo muscolare che alleni per primo verra allenato meglio è
             sempre saggio quindi partire da un <strong>muscolo grande</strong>{" "}
-            <span style={{ color: "#ff5252" }}>!</span>
+            <span className="text-alert">!</span>
           </p>
         </div>
       </div>
-    </>
+    </div>
   );
 }

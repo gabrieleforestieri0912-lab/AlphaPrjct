@@ -99,6 +99,10 @@ body {
   text-align: left;
 }
 
+.page-title-narrow {
+  max-width: 600px;
+}
+
 .cards-row {
   display: flex;
   gap: 24px;
@@ -568,6 +572,10 @@ ul.bullet-list li {
   font-size: 16px;
 }
 
+.paragraph-spaced {
+  margin-bottom: 32px;
+}
+
 .section {
   margin-top: 26px;
 }
@@ -815,4 +823,44 @@ ul.bullet-list li {
 .cta-business:hover {
   transform: translateY(-3px);
   box-shadow: 0 15px 35px rgba(59, 130, 246, 0.6);
+}
+
+.cta-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* Popup di "Vantaggi esclusivi" */
+.overlay.is-open,
+.popup.is-open {
+  display: block;
+}
+
+.popup-download {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.popup-download-business {
+  margin-top: 15px;
+}
+
+.popup-thumbnail {
+  max-width: 100px;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+}
+
+.popup-text {
+  margin: 20px 0;
+}
+
+/* Icona occhio del modulo di accesso */
+.eye-icon {
+  display: inline-block;
+  height: 1em;
+  width: 1.25em;
+  vertical-align: -0.125em;
+  overflow: visible;
 }
