@@ -1,33 +1,20 @@
 import { Suspense, type ReactNode } from "react";
-import { BannerVideo } from "@/components/BannerVideo";
+import { Banner, type BannerLayout } from "@/components/banner-markup";
 import {
   AdaptiveBannerClient,
-  BusinessOnlyClient,
   HiddenForBusinessClient,
-  type BannerLayout,
 } from "@/components/business-aware";
 
-/** Banner con il logo ALPHA PRJCT. */
-export function SiteBanner() {
-  return (
-    <div className="banner">
-      <img src="/assets/alpha-prjct-wide.png" alt="ALPHA PRJCT Banner" />
-    </div>
-  );
-}
+export { SiteBanner, VideoBanner } from "@/components/banner-markup";
 
-/** Banner video (di default quello della Business Room). */
-export function VideoBanner({ src }: { src?: string }) {
-  return (
-    <div className="container-video">
-      <BannerVideo src={src} />
-    </div>
-  );
-}
+/*
+ * Le varianti business dipendono da `?source=business`, letto nel browser:
+ * finché non è disponibile (pagine statiche) si mostra la variante standard.
+ */
 
 /**
  * Banner che diventa il video della Business Room quando la pagina è aperta
- * dall'area business (`?source=business`), altrimenti mostra il logo.
+ * dall'area business, altrimenti mostra il logo.
  * `compact` usa il banner ridotto delle pagine dei corsi.
  */
 export function AdaptiveBanner({
@@ -35,36 +22,18 @@ export function AdaptiveBanner({
 }: {
   layout?: BannerLayout;
 }) {
-  const fallback =
-    layout === "compact" ? (
-      <div className="banner-container">
-        <div className="banner-static">
-          <img src="/assets/alpha-prjct-wide.png" alt="ALPHA PRJCT Banner" />
-        </div>
-      </div>
-    ) : (
-      <SiteBanner />
-    );
-
   return (
-    <Suspense fallback={fallback}>
+    <Suspense fallback={<Banner layout={layout} video={false} />}>
       <AdaptiveBannerClient layout={layout} />
     </Suspense>
   );
 }
 
+/** Nasconde i figli quando la pagina è aperta dall'area business. */
 export function HiddenForBusiness({ children }: { children: ReactNode }) {
   return (
     <Suspense fallback={children}>
       <HiddenForBusinessClient>{children}</HiddenForBusinessClient>
-    </Suspense>
-  );
-}
-
-export function BusinessOnly({ children }: { children: ReactNode }) {
-  return (
-    <Suspense fallback={null}>
-      <BusinessOnlyClient>{children}</BusinessOnlyClient>
     </Suspense>
   );
 }

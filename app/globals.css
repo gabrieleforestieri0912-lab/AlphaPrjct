@@ -41,7 +41,6 @@ body {
   width: 100%;
   max-width: 900px;
   margin: 0 auto;
-  padding: 0 40px;
   display: flex;
   flex-direction: column;
   padding: 40px;
@@ -94,16 +93,6 @@ body {
   display: flex;
   width: 100%;
   max-width: 800px;
-  font-size: 40px;
-  font-weight: 700;
-  align-items: flex-start;
-  text-align: left;
-}
-
-.page-title-wide {
-  display: flex;
-  width: 100%;
-  max-width: 1000px;
   font-size: 40px;
   font-weight: 700;
   align-items: flex-start;
@@ -237,18 +226,7 @@ body {
   align-items: center;
   justify-content: center;
   width: 100%;
-  marginin: 0 auto;
   padding: 40px;
-  gap: 30px;
-}
-
-.page-content {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  padding-top: 30px;
   gap: 30px;
 }
 
@@ -281,10 +259,11 @@ body {
   display: flex;
   width: 100%;
   max-width: 800px;
-  font-size: 28px;
-  font-weight: 700;
   align-items: flex-start;
   color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
 }
 
 .courses-columns {
@@ -309,14 +288,6 @@ body {
   gap: 5px;
 }
 
-.icon-pill {
-  width: 30px;
-  height: 30px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
 .courses-list {
   display: flex;
   flex-direction: row;
@@ -338,11 +309,6 @@ body {
   text-decoration: none;
   font-weight: 600;
   color: #dddddd;
-}
-
-.item-icon path {
-  width: 10px;
-  height: 10px;
 }
 
 .cards-grid {
@@ -409,12 +375,6 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-}
-
-.section-title {
-  font-size: 22px;
-  font-weight: 700;
-  margin-bottom: 16px;
 }
 
 .intro-text p {
@@ -519,8 +479,9 @@ ul.bullet-list li {
 }
 
 .highlight-red {
-  color: #ff5a5a;
+  background-color: rgb(121, 14, 0);
   font-weight: 700;
+  color: #ffffff;
 }
 
 .container-video {
@@ -547,9 +508,14 @@ ul.bullet-list li {
 }
 
 .main-title {
-  font-size: 40px;
   font-weight: 800;
   text-align: center;
+  font-size: 14px;
+  color: #aaaaaa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
 }
 
 .container-service {
@@ -629,12 +595,6 @@ ul.bullet-list li {
   color: #ffffff;
 }
 
-.highlight-red {
-  background-color: rgb(121, 14, 0);
-  font-weight: 700;
-  color: #ffffff;
-}
-
 .highlight-yellow {
   background-color: rgba(255, 204, 0, 0.81);
   font-weight: 700;
@@ -687,14 +647,6 @@ ul.bullet-list li {
   flex-direction: column;
   gap: 10px;
 }
-.main-title {
-  font-size: 14px;
-  color: #aaaaaa;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-}
 .header-section h2 {
   font-size: 30px;
   font-weight: 700;
@@ -737,41 +689,6 @@ ul.bullet-list li {
 }
 .volume-title {
   color: #ffffff;
-}
-
-.toolbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #2c2c2c;
-  padding: 10px 15px;
-  border-radius: 8px;
-}
-.view-options button,
-.actions button {
-  background: none;
-  border: none;
-  color: #ffffff;
-  padding: 8px 12px;
-  border-radius: 5px;
-  cursor: pointer;
-  font-size: 14px;
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-.view-options button:hover,
-.actions button:hover {
-  background-color: #444444;
-}
-.view-options {
-  display: flex;
-  gap: 5px;
-  border: 1px solid #555;
-  border-radius: 5px;
-}
-.view-options .board-view {
-  background-color: #555;
 }
 
 .muscle-group-cards {

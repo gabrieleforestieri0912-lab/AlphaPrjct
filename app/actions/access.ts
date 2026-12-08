@@ -17,7 +17,11 @@ export async function login(
   area: AccessArea,
   code: string,
 ): Promise<LoginResult> {
-  if (!(area in ACCESS_AREAS) || typeof code !== "string" || code.length > 64) {
+  if (
+    !Object.hasOwn(ACCESS_AREAS, area) ||
+    typeof code !== "string" ||
+    code.length > 64
+  ) {
     return { ok: false, error: "invalid" };
   }
 

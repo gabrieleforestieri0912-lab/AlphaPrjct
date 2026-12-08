@@ -10,7 +10,6 @@
 .page-warrior-body-p1 .box {
   display: flex;
   flex-direction: column;
-  gap: 10px;
   background: #1a1a1a;
   border-radius: 8px;
   padding: 16px;

@@ -32,7 +32,7 @@ app/                     una cartella per pagina (page.tsx, più page.css se la 
   business/business.css  tema blu della Business Room (ex Source/business.css)
 app/actions/access.ts    Server Action che verifica il codice e apre la sessione
 proxy.ts                 protegge le pagine riservate prima che vengano servite
-components/              banner, modulo di accesso, popup dei vantaggi
+components/              banner, icone, voci di menu, modulo di accesso, popup dei vantaggi
 lib/access-areas.ts      quali pagine richiedono quale codice
 lib/auth.ts              verifica dei codici e cookie di sessione firmati (solo server)
 public/assets/           immagini e video (ex Asset/)

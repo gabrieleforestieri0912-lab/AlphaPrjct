@@ -45,13 +45,6 @@
   margin-bottom: 5px;
 }
 
-.page-warrior-body-p5 .card {
-  background-color: #1e1e1e;
-  padding: 15px;
-  border-radius: 8px;
-  margin-bottom: 15px;
-}
-
 .page-warrior-body-p5 .footer-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
